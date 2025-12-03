@@ -85,10 +85,28 @@ The project includes an interactive Python script where the user enters specific
 
 ---
 
-### 🎯 How the Script Works
-1. User enters academic/lifestyle values  
-2. Program compares inputs with dataset patterns  
-3. Conditional logic generates personalized recommendations  
+## 🖥️ Input–Output Flow (How the Script Works)
+
+The program follows a simple input–output mechanism where the user provides academic and lifestyle details, and the script generates personalized recommendations.
+
+# Step 1: Take user inputs
+sleep = int(input("Enter your sleep hours: "))
+attendance = int(input("Enter your attendance percentage: "))
+internet_usage = int(input("Enter your daily internet usage (in hours): "))
+study_hours = int(input("Enter your daily study hours: "))
+stress = int(input("Rate your stress level (1–10): "))
+parental_support = input("Parental involvement (Low/Medium/High): ")
+peer_influence = input("Peer influence (Good/Moderate/Poor): ")
+extracurricular = input("Do you participate in extracurriculars? (Yes/No): ")
+
+# Step 2: Process the inputs using conditional logic
+# (Program checks whether inputs are high/low/good/bad)
+
+# Step 3: Display recommendations based on user data
+print("Generating performance insights based on your inputs...")
+# Output includes sleep advice, study suggestions, stress warnings,
+# attendance guidance, internet usage alerts, and overall academic tips.
+
 
 Example:
 python
